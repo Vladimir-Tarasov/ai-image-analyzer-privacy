@@ -74,4 +74,4 @@ If the extension’s data practices change, this Privacy Policy will be updated 
 
 If you have any questions about this Privacy Policy, you can contact:
 
-Email: vtarasov.sk@gmail.com
+Email: vtarasov.assist@gmail.com
